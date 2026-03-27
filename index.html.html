@@ -1,0 +1,941 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+<!-- ══ PRIMARY SEO ══ -->
+<title>Dan Sproul Fine Art Photography | Landscape, Wildlife &amp; Nature Prints | Lima, Ohio</title>
+<meta name="description" content="Award-winning fine art photography by Dan Sproul. Shop museum-quality landscape, wildlife, waterfall, and nature prints on canvas, metal, acrylic &amp; framed. Ships worldwide from Lima, Ohio."/>
+<meta name="keywords" content="fine art photography, landscape photography prints, wildlife photography, nature photography, canvas prints, metal prints, framed prints, Ohio photographer, Lima Ohio photographer, Dan Sproul photography, Grand Teton prints, Alaska photography, Colorado landscape, Oregon waterfall photography, interior design photography, wall art, home decor photography"/>
+<meta name="author" content="Dan Sproul"/>
+<meta name="robots" content="index, follow"/>
+<link rel="canonical" href="https://dansproul.com/"/>
+
+<!-- ══ OPEN GRAPH (Facebook, Pinterest, LinkedIn) ══ -->
+<meta property="og:type" content="website"/>
+<meta property="og:url" content="https://dansproul.com/"/>
+<meta property="og:title" content="Dan Sproul Fine Art Photography | Landscape &amp; Wildlife Prints"/>
+<meta property="og:description" content="Award-winning fine art photographer based in Lima, Ohio. Museum-quality prints of landscapes, wildlife, and nature from America's most iconic wild places. Ships to all 50 states and 21 countries."/>
+<meta property="og:image" content="https://live.staticflickr.com/65535/53712323950_b0bd20a712_b.jpg"/>
+<meta property="og:image:width" content="1200"/>
+<meta property="og:image:height" content="630"/>
+<meta property="og:site_name" content="Dan Sproul Fine Art Photography"/>
+<meta property="og:locale" content="en_US"/>
+
+<!-- ══ TWITTER / X CARD ══ -->
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:title" content="Dan Sproul Fine Art Photography"/>
+<meta name="twitter:description" content="Award-winning landscape &amp; wildlife photography prints. Museum-quality canvas, metal, acrylic &amp; framed prints. Ships worldwide."/>
+<meta name="twitter:image" content="https://live.staticflickr.com/65535/53712323950_b0bd20a712_b.jpg"/>
+
+<!-- ══ GEO / LOCAL SEO ══ -->
+<meta name="geo.region" content="US-OH"/>
+<meta name="geo.placename" content="Lima, Ohio"/>
+<meta name="geo.position" content="40.7420;-84.1052"/>
+<meta name="ICBM" content="40.7420, -84.1052"/>
+
+<!-- ══ STRUCTURED DATA — LocalBusiness + ImageGallery ══ -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "LocalBusiness",
+      "@id": "https://dansproul.com/#business",
+      "name": "Dan Sproul Fine Art Photography",
+      "description": "Award-winning fine art photographer specializing in landscape, wildlife, and nature photography. Museum-quality prints available on canvas, metal, acrylic, and framed media.",
+      "url": "https://dansproul.com",
+      "email": "mndphoto@hotmail.com",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Lima",
+        "addressRegion": "OH",
+        "addressCountry": "US"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 40.7420,
+        "longitude": -84.1052
+      },
+      "image": "https://live.staticflickr.com/65535/53712323950_b0bd20a712_b.jpg",
+      "priceRange": "$$",
+      "sameAs": [
+        "https://dansproul.com",
+        "https://www.flickr.com/photos/mndprints/"
+      ]
+    },
+    {
+      "@type": "Person",
+      "@id": "https://dansproul.com/#person",
+      "name": "Dan Sproul",
+      "jobTitle": "Fine Art Photographer",
+      "url": "https://dansproul.com",
+      "email": "mndphoto@hotmail.com",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Lima",
+        "addressRegion": "OH",
+        "addressCountry": "US"
+      },
+      "knowsAbout": ["Landscape Photography", "Wildlife Photography", "Fine Art Prints", "Nature Photography", "Mixed Media Art"]
+    },
+    {
+      "@type": "ImageGallery",
+      "@id": "https://dansproul.com/#gallery",
+      "name": "Dan Sproul Fine Art Photography Gallery",
+      "description": "Fine art landscape, wildlife, waterfall, autumn, and vintage art photography collections.",
+      "url": "https://dansproul.com/#gallery",
+      "author": {"@id": "https://dansproul.com/#person"}
+    }
+  ]
+}
+</script>
+
+<!-- ══ FONTS ══ -->
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Jost:wght@200;300;400&display=swap" rel="stylesheet"/>
+
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  :root {
+    --black: #080807; --off-white: #f2efe8; --accent: #b5924a;
+    --dark-brown: #1c1710; --mid-brown: #2e2619; --muted: rgba(242,239,232,0.45);
+  }
+  html { scroll-behavior: smooth; }
+  body {
+    background: var(--black); color: var(--off-white);
+    font-family: 'Jost', sans-serif; font-weight: 300;
+    letter-spacing: .04em; cursor: none; overflow-x: hidden;
+  }
+
+  /* CURSOR */
+  .cursor {
+    position: fixed; width: 9px; height: 9px; background: var(--off-white);
+    border-radius: 50%; pointer-events: none; z-index: 9999;
+    transform: translate(-50%,-50%); mix-blend-mode: difference;
+    transition: width .3s, height .3s;
+  }
+  .cursor.hover { width: 44px; height: 44px; }
+
+  /* NAV */
+  nav {
+    position: fixed; top: 0; left: 0; right: 0; z-index: 200;
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 26px 56px;
+    background: linear-gradient(to bottom, rgba(8,8,7,.93) 0%, transparent 100%);
+  }
+  .nav-logo { text-decoration: none; opacity: 0; animation: fadeUp 1s .2s forwards; }
+  .nav-logo-name {
+    display: block; font-family: 'Cormorant Garamond', serif;
+    font-size: 1.12rem; font-weight: 300; letter-spacing: .18em;
+    text-transform: uppercase; color: var(--off-white);
+  }
+  .nav-logo-sub {
+    display: block; font-size: .52rem; letter-spacing: .35em;
+    text-transform: uppercase; color: var(--accent); margin-top: 2px;
+  }
+  .nav-links { display: flex; gap: 30px; list-style: none; align-items: center; }
+  .nav-links a {
+    color: var(--off-white); text-decoration: none; font-size: .63rem;
+    font-weight: 200; letter-spacing: .2em; text-transform: uppercase;
+    opacity: 0; animation: fadeUp 1s forwards; transition: color .3s;
+  }
+  .nav-links a:not(.nav-shop):hover { color: var(--accent); }
+  .nav-links a.nav-shop {
+    border: 1px solid rgba(181,146,74,.4); padding: 7px 16px; color: var(--accent);
+  }
+  .nav-links a.nav-shop:hover { background: rgba(181,146,74,.12); }
+  .nav-links li:nth-child(1) a { animation-delay:.28s; }
+  .nav-links li:nth-child(2) a { animation-delay:.42s; }
+  .nav-links li:nth-child(3) a { animation-delay:.56s; }
+  .nav-links li:nth-child(4) a { animation-delay:.70s; }
+  .nav-links li:nth-child(5) a { animation-delay:.84s; }
+  .nav-links li:nth-child(6) a { animation-delay:.98s; }
+  .nav-links li:nth-child(7) a { animation-delay:1.12s; }
+  .hamburger {
+    display: none; flex-direction: column; gap: 5px;
+    cursor: none; background: none; border: none; padding: 4px;
+  }
+  .hamburger span { display: block; width: 24px; height: 1px; background: var(--off-white); }
+
+  /* HERO */
+  .hero {
+    height: 100vh; position: relative; display: flex;
+    align-items: flex-end; padding: 0 56px 72px; overflow: hidden;
+  }
+  .hero-bg {
+    position: absolute; inset: 0;
+    background-image: url('img_hero.jpg');
+    background-size: cover; background-position: center 50%;
+    filter: brightness(.47) saturate(.88);
+  }
+  .hero-bg::after {
+    content: ''; position: absolute; inset: 0;
+    background: linear-gradient(to top, rgba(8,8,7,.97) 0%, rgba(8,8,7,.25) 54%, rgba(8,8,7,.04) 100%);
+  }
+  .grain {
+    position: absolute; inset: 0; pointer-events: none; z-index: 1; opacity: .038;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.75' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='300' height='300' filter='url(%23n)'/%3E%3C/svg%3E");
+  }
+  .hero::before {
+    content: ''; position: absolute; z-index: 2;
+    left: 56px; top: 130px; bottom: 90px; width: 1px;
+    background: linear-gradient(to bottom, transparent, rgba(181,146,74,.38) 28%, rgba(181,146,74,.38) 72%, transparent);
+  }
+  .hero-content { position: relative; z-index: 3; }
+  .hero-eyebrow {
+    font-size: .6rem; letter-spacing: .42em; text-transform: uppercase;
+    color: var(--accent); margin-bottom: 16px;
+    opacity: 0; animation: fadeUp 1s .9s forwards;
+  }
+  .hero-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(3.6rem, 9vw, 7.5rem); font-weight: 300;
+    line-height: .92; letter-spacing: -.02em;
+    opacity: 0; animation: fadeUp 1.2s 1.1s forwards;
+  }
+  .hero-title em { font-style: italic; color: var(--accent); }
+  .hero-tagline {
+    margin-top: 22px; font-size: .7rem; letter-spacing: .2em;
+    text-transform: uppercase; color: rgba(242,239,232,.5); line-height: 2;
+    opacity: 0; animation: fadeUp 1s 1.5s forwards;
+  }
+  .hero-cta {
+    display: inline-block; margin-top: 36px; padding: 14px 42px;
+    border: 1px solid rgba(181,146,74,.38); font-size: .62rem;
+    letter-spacing: .26em; text-transform: uppercase; color: var(--off-white);
+    text-decoration: none; opacity: 0; animation: fadeUp 1s 1.9s forwards;
+    transition: background .3s, border-color .3s, color .3s;
+  }
+  .hero-cta:hover { background: rgba(181,146,74,.12); border-color: var(--accent); color: var(--accent); }
+  .hero-credit {
+    position: absolute; right: 56px; bottom: 34px; z-index: 3;
+    font-size: .5rem; letter-spacing: .15em; text-transform: uppercase;
+    color: rgba(242,239,232,.2); text-align: right; line-height: 1.8;
+  }
+  .hero-credit a { color: rgba(242,239,232,.28); text-decoration: none; transition: color .3s; }
+  .hero-credit a:hover { color: var(--accent); }
+  .hero-scroll {
+    position: absolute; left: 84px; bottom: 36px; z-index: 3;
+    writing-mode: vertical-lr; font-size: .54rem; letter-spacing: .28em;
+    text-transform: uppercase; color: var(--muted);
+    opacity: 0; animation: fadeUp 1s 2.2s forwards;
+  }
+  .hero-scroll::after {
+    content: ''; display: block; width: 1px; height: 48px;
+    background: linear-gradient(to bottom, var(--accent), transparent); margin: 12px auto 0;
+  }
+
+  /* TICKER */
+  .ticker {
+    overflow: hidden; white-space: nowrap; background: var(--dark-brown);
+    padding: 17px 0; border-top: 1px solid rgba(181,146,74,.12);
+    border-bottom: 1px solid rgba(181,146,74,.12);
+  }
+  .ticker-track { display: inline-block; animation: ticker 34s linear infinite; }
+  .ticker-track span {
+    display: inline-block; font-size: .57rem; letter-spacing: .28em;
+    text-transform: uppercase; color: var(--muted); padding: 0 26px;
+  }
+  .ticker-track .dot { color: var(--accent); padding: 0 4px; letter-spacing: 0; }
+  @keyframes ticker { from { transform:translateX(0); } to { transform:translateX(-50%); } }
+
+  /* SECTIONS */
+  section { padding: 108px 56px; }
+  .section-label {
+    font-size: .56rem; letter-spacing: .4em; text-transform: uppercase;
+    color: var(--accent); margin-bottom: 60px; display: flex; align-items: center; gap: 18px;
+  }
+  .section-label::after {
+    content: ''; height: 1px; max-width: 100px; flex: 1;
+    background: linear-gradient(to right, var(--accent), transparent); opacity: .4;
+  }
+
+  /* COLLECTIONS GRID */
+  .coll-grid {
+    display: grid; grid-template-columns: repeat(12, 1fr);
+    grid-template-rows: 400px 310px; gap: 4px;
+  }
+  .c-land { grid-column: 1/8;  grid-row: 1; }
+  .c-wild { grid-column: 8/13; grid-row: 1; }
+  .c-bw   { grid-column: 1/5;  grid-row: 2; }
+  .c-aut  { grid-column: 5/9;  grid-row: 2; }
+  .c-wat  { grid-column: 9/11; grid-row: 2; }
+  .c-vin  { grid-column: 11/13;grid-row: 2; }
+  .coll-card { position: relative; overflow: hidden; cursor: none; }
+  .coll-card img {
+    width: 100%; height: 100%; object-fit: cover; display: block;
+    transition: transform .95s cubic-bezier(.25,.46,.45,.94), filter .7s;
+    filter: brightness(.8) saturate(.88);
+  }
+  .coll-card:hover img { transform: scale(1.07); filter: brightness(1.02) saturate(1.06); }
+  .coll-overlay {
+    position: absolute; inset: 0;
+    background: linear-gradient(to top, rgba(8,8,7,.92) 0%, rgba(8,8,7,.06) 52%, transparent 100%);
+    display: flex; flex-direction: column; justify-content: flex-end;
+    padding: 22px 20px; transition: background .4s;
+  }
+  .coll-card:hover .coll-overlay {
+    background: linear-gradient(to top, rgba(8,8,7,.96) 0%, rgba(8,8,7,.22) 58%, transparent 100%);
+  }
+  .c-cat { font-size: .5rem; letter-spacing: .34em; text-transform: uppercase; color: var(--accent); margin-bottom: 5px; }
+  .c-title { font-family: 'Cormorant Garamond', serif; font-size: clamp(.92rem,1.4vw,1.38rem); font-weight: 300; line-height: 1.15; }
+  .c-sub { margin-top: 5px; font-size: .56rem; letter-spacing: .13em; color: rgba(242,239,232,.45); line-height: 1.6; }
+  .c-cta {
+    margin-top: 11px; font-size: .54rem; letter-spacing: .22em;
+    text-transform: uppercase; color: var(--accent); text-decoration: none;
+    display: inline-block; opacity: 0; transform: translateY(8px);
+    transition: opacity .32s, transform .32s;
+  }
+  .coll-card:hover .c-cta { opacity: 1; transform: translateY(0); }
+
+  /* ══ GALLERY / MOCKUP SECTION ══ */
+  #gallery { background: #0b0a08; }
+  .gallery-intro {
+    max-width: 560px; margin-bottom: 64px;
+  }
+  .gallery-intro p {
+    font-size: .82rem; line-height: 2; color: rgba(242,239,232,.55); margin-top: 14px;
+  }
+
+  /* Mockup row */
+  .mockup-row {
+    display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 32px; margin-bottom: 64px;
+  }
+  .mockup-card { position: relative; cursor: none; }
+  .mockup-card:hover .mockup-img img { filter: brightness(.95); }
+
+  /* WALL SCENE — warm living-room-ish bg */
+  .mockup-wall {
+    width: 100%; aspect-ratio: 4/3; position: relative; overflow: hidden;
+    display: flex; align-items: center; justify-content: center;
+  }
+  .wall-bg {
+    position: absolute; inset: 0;
+  }
+
+  /* Canvas-wrapped mock */
+  .mock-canvas-wrap {
+    position: relative; z-index: 2; box-shadow: 8px 10px 40px rgba(0,0,0,.55);
+  }
+  .mock-canvas-wrap img {
+    display: block; width: 100%; height: 100%; object-fit: cover;
+  }
+  /* Canvas edge depth */
+  .mock-canvas-wrap::before {
+    content: ''; position: absolute; top: 0; right: -8px; bottom: -8px; left: 8px;
+    z-index: -1; filter: brightness(.4);
+  }
+
+  /* Framed mock */
+  .mock-frame-outer {
+    position: relative; z-index: 2;
+    border: 14px solid #f0ebe2;
+    box-shadow: 0 0 0 1px rgba(0,0,0,.3), 6px 10px 36px rgba(0,0,0,.6);
+  }
+  .mock-frame-outer::after {
+    content: ''; position: absolute; inset: -5px;
+    border: 1px solid rgba(0,0,0,.18); pointer-events: none;
+  }
+  .mock-frame-outer img { display: block; width: 100%; height: 100%; object-fit: cover; }
+
+  /* Metal print mock */
+  .mock-metal {
+    position: relative; z-index: 2;
+    box-shadow: 2px 4px 32px rgba(0,0,0,.7), 0 0 0 1px rgba(255,255,255,.06);
+    background: #c8c8c8;
+  }
+  .mock-metal img { display: block; width: 100%; height: 100%; object-fit: cover; filter: contrast(1.05) saturate(1.08); }
+  .mock-metal::after {
+    content: ''; position: absolute; inset: 0;
+    background: linear-gradient(135deg, rgba(255,255,255,.08) 0%, transparent 50%);
+    pointer-events: none;
+  }
+
+  .mockup-label {
+    margin-top: 18px; text-align: center;
+  }
+  .mockup-label h4 {
+    font-family: 'Cormorant Garamond', serif; font-size: 1.05rem;
+    font-weight: 300; color: var(--off-white); margin-bottom: 4px;
+  }
+  .mockup-label p { font-size: .6rem; letter-spacing: .18em; text-transform: uppercase; color: var(--accent); }
+
+  /* Gallery grid — sample images */
+  .gallery-grid {
+    display: grid; grid-template-columns: repeat(4,1fr); gap: 3px;
+  }
+  .gal-item { position: relative; overflow: hidden; cursor: none; aspect-ratio: 1/1; }
+  .gal-item.tall { aspect-ratio: 2/3; }
+  .gal-item.wide { grid-column: span 2; aspect-ratio: 2/1; }
+  .gal-item img {
+    width: 100%; height: 100%; object-fit: cover; display: block;
+    transition: transform .8s cubic-bezier(.25,.46,.45,.94), filter .6s;
+    filter: brightness(.85) saturate(.88);
+  }
+  .gal-item:hover img { transform: scale(1.05); filter: brightness(1) saturate(1.04); }
+  .gal-overlay {
+    position: absolute; inset: 0;
+    background: linear-gradient(to top, rgba(8,8,7,.8) 0%, transparent 60%);
+    opacity: 0; transition: opacity .35s;
+    display: flex; align-items: flex-end; padding: 14px;
+  }
+  .gal-item:hover .gal-overlay { opacity: 1; }
+  .gal-name {
+    font-size: .55rem; letter-spacing: .2em; text-transform: uppercase; color: var(--off-white);
+  }
+
+  /* Lightbox */
+  .lightbox {
+    position: fixed; inset: 0; background: rgba(8,8,7,.97);
+    z-index: 1000; display: flex; align-items: center; justify-content: center;
+    opacity: 0; pointer-events: none; transition: opacity .4s;
+    backdrop-filter: blur(12px);
+  }
+  .lightbox.open { opacity: 1; pointer-events: all; }
+  .lightbox img { max-width: 88vw; max-height: 88vh; object-fit: contain; }
+  .lb-close {
+    position: absolute; top: 28px; right: 36px;
+    font-size: .6rem; letter-spacing: .25em; text-transform: uppercase;
+    color: var(--accent); cursor: none; background: none; border: none;
+  }
+  .lb-caption {
+    position: absolute; bottom: 28px; left: 50%; transform: translateX(-50%);
+    font-size: .6rem; letter-spacing: .2em; text-transform: uppercase;
+    color: rgba(242,239,232,.45); text-align: center;
+  }
+
+  /* PROMO */
+  .promo {
+    position: relative; min-height: 56vh;
+    display: flex; align-items: center; justify-content: center; overflow: hidden;
+  }
+  .promo-bg { position: absolute; inset: 0; background: radial-gradient(ellipse at 50% 50%, #261c05 0%, #0a0806 70%); }
+  .promo-inner {
+    position: relative; z-index: 2; text-align: center; padding: 80px 40px; max-width: 660px;
+  }
+  .promo-inner h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(2.4rem,5vw,4.4rem); font-weight: 300; line-height: 1.1; margin-bottom: 18px;
+    color: var(--off-white);
+  }
+  .promo-inner h2 em { font-style: italic; color: var(--accent); }
+  .promo-inner p { font-size: .72rem; letter-spacing: .14em; color: var(--muted); line-height: 2; margin-bottom: 40px; }
+  .btns { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; }
+  .btn {
+    display: inline-block; padding: 14px 40px; font-size: .62rem;
+    letter-spacing: .25em; text-transform: uppercase; text-decoration: none; transition: all .3s;
+  }
+  .btn-solid { background: var(--accent); color: var(--black); border: 1px solid var(--accent); }
+  .btn-solid:hover { background: #c9a45a; border-color: #c9a45a; }
+  .btn-out { border: 1px solid rgba(181,146,74,.4); color: var(--off-white); }
+  .btn-out:hover { background: rgba(181,146,74,.12); border-color: var(--accent); color: var(--accent); }
+
+  /* PRINTS */
+  .prints-grid { display: grid; grid-template-columns: repeat(4,1fr); gap: 2px; }
+  .print-card { padding: 40px 26px; background: #0d0b08; text-align: center; transition: background .3s; cursor: none; }
+  .print-card:hover { background: #161209; }
+  .p-icon {
+    width: 46px; height: 46px; margin: 0 auto 18px;
+    border: 1px solid rgba(181,146,74,.22); border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+  }
+  .p-icon svg { width: 20px; height: 20px; stroke: var(--accent); fill: none; stroke-width: 1.2; }
+  .print-card h3 { font-family: 'Cormorant Garamond', serif; font-size: 1.05rem; font-weight: 300; margin-bottom: 9px; color: var(--off-white); }
+  .print-card p { font-size: .63rem; line-height: 1.85; color: var(--muted); }
+
+  /* ABOUT */
+  .about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 96px; align-items: center; }
+  .about-img-wrap { position: relative; }
+  .about-img-box {
+    width: 100%; aspect-ratio: 3/4; overflow: hidden; background: var(--mid-brown);
+    display: flex; align-items: center; justify-content: center;
+    font-size: .58rem; letter-spacing: .25em; text-transform: uppercase; color: rgba(181,146,74,.35);
+  }
+  .about-img-box img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .about-img-wrap::before {
+    content: ''; position: absolute; inset: -14px -14px 14px 14px;
+    border: 1px solid rgba(181,146,74,.15); z-index: -1;
+  }
+  .about-img-wrap::after {
+    content: 'Award\2013Winning'; position: absolute; bottom: -20px; right: -20px;
+    padding: 10px 18px; background: var(--accent); color: var(--black);
+    font-size: .5rem; letter-spacing: .22em; text-transform: uppercase;
+  }
+  .about-text h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(2rem,3.5vw,3.2rem); font-weight: 300; line-height: 1.15; margin-bottom: 26px; color: var(--off-white);
+  }
+  .about-text h2 em { font-style: italic; color: var(--accent); }
+  .about-text p { font-size: .8rem; line-height: 2; color: rgba(242,239,232,.62); margin-bottom: 15px; }
+  .stats {
+    display: flex; gap: 40px; margin-top: 40px; padding-top: 34px;
+    border-top: 1px solid rgba(255,255,255,.07);
+  }
+  .stat-n { font-family: 'Cormorant Garamond', serif; font-size: 2.6rem; font-weight: 300; color: var(--accent); display: block; line-height: 1; }
+  .stat-l { font-size: .54rem; letter-spacing: .2em; text-transform: uppercase; color: var(--muted); margin-top: 4px; }
+
+  /* BLOG STRIP */
+  .blog-strip {
+    background: #0c0a07; padding: 64px 56px;
+    display: flex; align-items: center; justify-content: space-between; gap: 40px;
+    border-top: 1px solid rgba(181,146,74,.1); border-bottom: 1px solid rgba(181,146,74,.1);
+  }
+  .blog-text h3 { font-family: 'Cormorant Garamond', serif; font-size: clamp(1.6rem,2.5vw,2.4rem); font-weight: 300; margin-bottom: 10px; color: var(--off-white); }
+  .blog-text h3 em { font-style: italic; color: var(--accent); }
+  .blog-text p { font-size: .72rem; letter-spacing: .12em; color: var(--muted); line-height: 1.9; }
+  .blog-tags { display: flex; gap: 12px; align-items: center; flex-shrink: 0; flex-wrap: wrap; }
+  .blog-tag {
+    padding: 9px 18px; border: 1px solid rgba(181,146,74,.18); text-decoration: none;
+    font-size: .56rem; letter-spacing: .2em; text-transform: uppercase;
+    color: rgba(242,239,232,.45); transition: border-color .3s, color .3s;
+  }
+  .blog-tag:hover { border-color: var(--accent); color: var(--accent); }
+
+  /* CONTACT */
+  .contact-wrap { background: #050504; text-align: center; padding: 108px 56px; }
+  .contact-wrap h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(2.4rem,5vw,4rem); font-weight: 300; margin-bottom: 14px;
+    /* FIXED: now uses off-white base color + accent for em */
+    color: var(--off-white);
+  }
+  .contact-wrap h2 em { font-style: italic; color: var(--accent); }
+  .contact-wrap > p { font-size: .72rem; letter-spacing: .14em; color: var(--muted); margin-bottom: 10px; }
+  .contact-email {
+    display: inline-block; font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(1.1rem,2.2vw,1.7rem); font-style: italic; color: var(--accent);
+    text-decoration: none; border-bottom: 1px solid rgba(181,146,74,.3);
+    padding-bottom: 4px; margin-bottom: 58px; transition: border-color .3s;
+  }
+  .contact-email:hover { border-color: var(--accent); }
+  .contact-cards { display: grid; grid-template-columns: repeat(3,1fr); gap: 2px; text-align: left; }
+  .contact-card { padding: 34px 28px; background: #0d0b09; }
+  .cc-label { font-size: .52rem; letter-spacing: .35em; text-transform: uppercase; color: var(--accent); margin-bottom: 12px; }
+  .cc-val { font-family: 'Cormorant Garamond', serif; font-size: 1.05rem; font-weight: 300; line-height: 1.6; color: var(--off-white); }
+  .cc-val a { color: var(--off-white); text-decoration: none; transition: color .3s; }
+  .cc-val a:hover { color: var(--accent); }
+
+  /* FOOTER */
+  footer {
+    padding: 30px 56px; border-top: 1px solid rgba(255,255,255,.05);
+    display: flex; justify-content: space-between; align-items: center;
+    font-size: .54rem; letter-spacing: .18em; text-transform: uppercase;
+    color: rgba(242,239,232,.18); flex-wrap: wrap; gap: 10px;
+  }
+  footer a { color: rgba(242,239,232,.18); text-decoration: none; transition: color .3s; }
+  footer a:hover { color: var(--accent); }
+
+  /* RESPONSIVE */
+  @media (max-width: 1100px) { .coll-grid { grid-template-rows: 320px 270px; } }
+  @media (max-width: 900px) {
+    .coll-grid { grid-template-columns:1fr 1fr; grid-template-rows: 280px 260px 260px 240px; }
+    .c-land { grid-column:1/3; grid-row:1; } .c-wild { grid-column:1/2; grid-row:2; }
+    .c-bw   { grid-column:2/3; grid-row:2; } .c-aut  { grid-column:1/2; grid-row:3; }
+    .c-wat  { grid-column:2/3; grid-row:3; } .c-vin  { grid-column:1/3; grid-row:4; }
+    .mockup-row { grid-template-columns:1fr 1fr; }
+    .gallery-grid { grid-template-columns: repeat(2,1fr); }
+    .prints-grid { grid-template-columns: repeat(2,1fr); }
+    .about-grid { grid-template-columns:1fr; gap:52px; }
+    .contact-cards { grid-template-columns:1fr; }
+    .blog-strip { flex-direction:column; }
+  }
+  @media (max-width: 660px) {
+    nav { padding:18px 24px; } .nav-links { display:none; } .hamburger { display:flex; }
+    section { padding:72px 24px; } .hero { padding:0 24px 56px; }
+    .hero::before { left:24px; } .hero-scroll { left:24px; } .hero-credit { right:24px; }
+    .blog-strip { padding:48px 24px; } .contact-wrap { padding:72px 24px; }
+    footer { padding:24px; flex-direction:column; text-align:center; }
+    .coll-grid { grid-template-columns:1fr; grid-template-rows:repeat(6,260px); }
+    .c-land,.c-wild,.c-bw,.c-aut,.c-wat,.c-vin { grid-column:1; }
+    .c-land{grid-row:1;}.c-wild{grid-row:2;}.c-bw{grid-row:3;}
+    .c-aut{grid-row:4;}.c-wat{grid-row:5;}.c-vin{grid-row:6;}
+    .mockup-row { grid-template-columns:1fr; }
+    .gallery-grid { grid-template-columns:1fr 1fr; }
+    .stats { gap:24px; }
+  }
+
+  @keyframes fadeUp { from{opacity:0;transform:translateY(22px);} to{opacity:1;transform:translateY(0);} }
+  .reveal { opacity:0; transform:translateY(28px); transition: opacity .95s cubic-bezier(.25,.46,.45,.94), transform .95s cubic-bezier(.25,.46,.45,.94); }
+  .reveal.visible { opacity:1; transform:translateY(0); }
+  .d1{transition-delay:.1s;} .d2{transition-delay:.2s;} .d3{transition-delay:.3s;} .d4{transition-delay:.4s;}
+</style>
+</head>
+<body>
+
+<div class="cursor" id="cursor"></div>
+
+<!-- LIGHTBOX -->
+<div class="lightbox" id="lightbox">
+  <button class="lb-close" id="lbClose">✕ Close</button>
+  <img id="lbImg" src="" alt=""/>
+  <p class="lb-caption" id="lbCaption"></p>
+</div>
+
+<!-- NAV -->
+<nav>
+  <a href="#" class="nav-logo">
+    <span class="nav-logo-name">Dan Sproul</span>
+    <span class="nav-logo-sub">Fine Art Photography</span>
+  </a>
+  <ul class="nav-links">
+    <li><a href="#collections">Collections</a></li>
+    <li><a href="#gallery">Gallery</a></li>
+    <li><a href="#prints">Prints</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="https://dansproul.com/blog" target="_blank">Blog</a></li>
+    <li><a href="#contact">Contact</a></li>
+    <li><a href="https://dansproul.com/shop" target="_blank" class="nav-shop">Shop ↗</a></li>
+  </ul>
+  <button class="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+</nav>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="hero-bg"></div>
+  <div class="grain"></div>
+  <div class="hero-content">
+    <p class="hero-eyebrow">Award-Winning Fine Art · Lima, Ohio</p>
+    <h1 class="hero-title">Nature,<br/><em>Captured.</em></h1>
+    <p class="hero-tagline">Landscape photography &amp; fine art from<br/>America's most iconic wild places</p>
+    <a href="#collections" class="hero-cta">Explore the Gallery</a>
+  </div>
+  <div class="hero-credit">
+    Valdez Glacier Lake · Alaska<br/>
+    <a href="https://dansproul.com" target="_blank">© Dan Sproul Photography</a>
+  </div>
+  <span class="hero-scroll">Scroll</span>
+</div>
+
+<!-- TICKER -->
+<div class="ticker">
+  <div class="ticker-track">
+    <span>Valdez Glacier Lake · Alaska</span><span class="dot">✦</span>
+    <span>Cannon Beach · Oregon</span><span class="dot">✦</span>
+    <span>Chimney Peak · Colorado</span><span class="dot">✦</span>
+    <span>Cades Cove · Tennessee</span><span class="dot">✦</span>
+    <span>Denali Highway · Alaska</span><span class="dot">✦</span>
+    <span>Bridal Veil Falls · Oregon</span><span class="dot">✦</span>
+    <span>Grand Teton National Park</span><span class="dot">✦</span>
+    <span>Maroon Bells · Colorado</span><span class="dot">✦</span>
+    <span>Maligne Lake · Alberta</span><span class="dot">✦</span>
+    <span>Great Smoky Mountains</span><span class="dot">✦</span>
+    <span>Valdez Glacier Lake · Alaska</span><span class="dot">✦</span>
+    <span>Cannon Beach · Oregon</span><span class="dot">✦</span>
+    <span>Chimney Peak · Colorado</span><span class="dot">✦</span>
+    <span>Cades Cove · Tennessee</span><span class="dot">✦</span>
+    <span>Denali Highway · Alaska</span><span class="dot">✦</span>
+    <span>Bridal Veil Falls · Oregon</span><span class="dot">✦</span>
+    <span>Grand Teton National Park</span><span class="dot">✦</span>
+    <span>Maroon Bells · Colorado</span><span class="dot">✦</span>
+    <span>Maligne Lake · Alberta</span><span class="dot">✦</span>
+    <span>Great Smoky Mountains</span><span class="dot">✦</span>
+  </div>
+</div>
+
+<!-- COLLECTIONS -->
+<section id="collections">
+  <p class="section-label reveal">Collections</p>
+  <div class="coll-grid">
+    <div class="coll-card c-land reveal" data-lb="img_landscape.jpg" data-caption="Cannon Beach · Haystack Rock · Oregon">
+      <img src="img_landscape.jpg" alt="Cannon Beach Haystack Rock Oregon fine art landscape photography by Dan Sproul, Lima Ohio"/>
+      <div class="coll-overlay">
+        <span class="c-cat">Featured Collection</span>
+        <h2 class="c-title">Landscape Photography</h2>
+        <p class="c-sub">618 images · Oregon Coast · Rockies · Badlands · Alaska</p>
+        <a class="c-cta" href="https://dansproul.com/art/landscape" target="_blank">View Collection →</a>
+      </div>
+    </div>
+    <div class="coll-card c-wild reveal d1" data-lb="img_wildlife.jpg" data-caption="Black Bear Cub · Cades Cove · Tennessee">
+      <img src="img_wildlife.jpg" alt="Black Bear Cub in Cades Cove Tennessee wildlife photography print by Dan Sproul"/>
+      <div class="coll-overlay">
+        <span class="c-cat">Wildlife</span>
+        <h2 class="c-title">Wildlife Photography</h2>
+        <p class="c-sub">171 images · Bears · Eagles · Moose · Songbirds</p>
+        <a class="c-cta" href="https://dansproul.com/art/wildlife" target="_blank">View Collection →</a>
+      </div>
+    </div>
+    <div class="coll-card c-bw reveal" data-lb="img_bw.jpg" data-caption="Denali Highway · Alaska · Black &amp; White">
+      <img src="img_bw.jpg" alt="Denali Highway Alaska black and white landscape photography print by Dan Sproul"/>
+      <div class="coll-overlay">
+        <span class="c-cat">Monochrome</span>
+        <h2 class="c-title">Black &amp; White</h2>
+        <p class="c-sub">343 images · Dramatic · Moody · Timeless</p>
+        <a class="c-cta" href="https://dansproul.com/art/black+and+white" target="_blank">View Collection →</a>
+      </div>
+    </div>
+    <div class="coll-card c-aut reveal d1" data-lb="img_autumn.jpg" data-caption="Chimney Peak · Colorado · Autumn">
+      <img src="img_autumn.jpg" alt="Chimney Peak Mountain Colorado autumn fall foliage photography print by Dan Sproul"/>
+      <div class="coll-overlay">
+        <span class="c-cat">Season</span>
+        <h2 class="c-title">Autumn Collection</h2>
+        <p class="c-sub">249 images · Colorado · Ohio · New England</p>
+        <a class="c-cta" href="https://dansproul.com/art/nature" target="_blank">View Collection →</a>
+      </div>
+    </div>
+    <div class="coll-card c-wat reveal d2" data-lb="img_waterfall.jpg" data-caption="Bridal Veil Falls · Oregon">
+      <img src="img_waterfall.jpg" alt="Bridal Veil Falls Oregon long exposure waterfall photography print by Dan Sproul" style="object-position:center top"/>
+      <div class="coll-overlay">
+        <span class="c-cat">Water</span>
+        <h2 class="c-title">Waterfalls &amp; Rivers</h2>
+        <p class="c-sub">266 images · Oregon · Cascades</p>
+        <a class="c-cta" href="https://dansproul.com/art/serene" target="_blank">View Collection →</a>
+      </div>
+    </div>
+    <div class="coll-card c-vin reveal d3" data-lb="img_vintage.jpg" data-caption="1967 Hunting Stand Patent · Vintage Art">
+      <img src="img_vintage.jpg" alt="1967 Hunting Stand Patent vintage mixed media art print by Dan Sproul"/>
+      <div class="coll-overlay">
+        <span class="c-cat">Mixed Media</span>
+        <h2 class="c-title">Vintage &amp; Patent Art</h2>
+        <p class="c-sub">559 images · Patents · Maps · Typography</p>
+        <a class="c-cta" href="https://dansproul.com/art/patent" target="_blank">View Collection →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY / MOCKUP SECTION -->
+<section id="gallery">
+  <p class="section-label reveal">In Your Space</p>
+  <div class="gallery-intro reveal">
+    <p>See how Dan's photography looks as fine art prints in real interiors — canvas-wrapped, framed, and metal. Each medium brings a distinct character to the image. Click any photo below to view full size.</p>
+  </div>
+
+  <!-- PRINT MOCKUPS -->
+  <div class="mockup-row reveal">
+
+    <!-- Canvas wrap mockup -->
+    <div class="mockup-card">
+      <div class="mockup-wall">
+        <div class="wall-bg" style="background:linear-gradient(160deg,#d4c8b4,#c2b49a,#b8a88c)"></div>
+        <div class="mock-canvas-wrap" style="width:62%;height:62%">
+          <img src="img_landscape.jpg" alt="Cannon Beach Haystack Rock on canvas wall art print by Dan Sproul Photography"/>
+          <div class="mock-canvas-wrap::before" style="background:url('img_landscape.jpg');background-size:cover"></div>
+        </div>
+      </div>
+      <div class="mockup-label">
+        <h4>Canvas Wrap</h4>
+        <p>Gallery-stretched · Ready to hang</p>
+      </div>
+    </div>
+
+    <!-- Framed mockup -->
+    <div class="mockup-card">
+      <div class="mockup-wall">
+        <div class="wall-bg" style="background:linear-gradient(160deg,#e8e0d4,#ddd4c4,#d4c8b8)"></div>
+        <div class="mock-frame-outer" style="width:54%;height:56%">
+          <img src="img_autumn.jpg" alt="Chimney Peak Colorado autumn in white frame wall art print by Dan Sproul Photography"/>
+        </div>
+      </div>
+      <div class="mockup-label">
+        <h4>Framed Print</h4>
+        <p>Archival paper · White frame</p>
+      </div>
+    </div>
+
+    <!-- Metal print mockup -->
+    <div class="mockup-card">
+      <div class="mockup-wall">
+        <div class="wall-bg" style="background:linear-gradient(160deg,#2a2a2a,#1e1e1e,#222)"></div>
+        <div class="mock-metal" style="width:68%;height:52%">
+          <img src="img_hero.jpg" alt="Valdez Glacier Lake Alaska on metal print wall art by Dan Sproul Photography"/>
+        </div>
+      </div>
+      <div class="mockup-label">
+        <h4>Metal Print</h4>
+        <p>Dye-infused aluminum · Vivid &amp; bold</p>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- GALLERY GRID -->
+  <div class="gallery-grid reveal">
+    <div class="gal-item wide" data-lb="img_hero.jpg" data-caption="Valdez Glacier Lake · Alaska">
+      <img src="img_hero.jpg" alt="Valdez Glacier Lake Alaska moody fine art landscape photography by Dan Sproul"/>
+      <div class="gal-overlay"><span class="gal-name">Valdez Glacier Lake · Alaska</span></div>
+    </div>
+    <div class="gal-item" data-lb="img_wildlife.jpg" data-caption="Black Bear Cub · Cades Cove · Tennessee">
+      <img src="img_wildlife.jpg" alt="Black Bear Cub Cades Cove Tennessee wildlife photography Dan Sproul"/>
+      <div class="gal-overlay"><span class="gal-name">Black Bear Cub · Cades Cove</span></div>
+    </div>
+    <div class="gal-item" data-lb="img_waterfall.jpg" data-caption="Bridal Veil Falls · Oregon">
+      <img src="img_waterfall.jpg" alt="Bridal Veil Falls Oregon long exposure fine art photography Dan Sproul" style="object-position:center top"/>
+      <div class="gal-overlay"><span class="gal-name">Bridal Veil Falls · Oregon</span></div>
+    </div>
+    <div class="gal-item" data-lb="img_autumn.jpg" data-caption="Chimney Peak · Colorado · Autumn">
+      <img src="img_autumn.jpg" alt="Chimney Peak Colorado fall autumn foliage fine art photography Dan Sproul"/>
+      <div class="gal-overlay"><span class="gal-name">Chimney Peak · Colorado</span></div>
+    </div>
+    <div class="gal-item" data-lb="img_bw.jpg" data-caption="Denali Highway · Alaska · Black &amp; White">
+      <img src="img_bw.jpg" alt="Denali Highway Alaska dramatic black and white mountain photography Dan Sproul"/>
+      <div class="gal-overlay"><span class="gal-name">Denali Highway · Alaska</span></div>
+    </div>
+    <div class="gal-item wide" data-lb="img_landscape.jpg" data-caption="Cannon Beach · Haystack Rock · Oregon">
+      <img src="img_landscape.jpg" alt="Cannon Beach Haystack Rock Oregon coastal landscape photography Dan Sproul"/>
+      <div class="gal-overlay"><span class="gal-name">Cannon Beach · Oregon</span></div>
+    </div>
+    <div class="gal-item" data-lb="img_vintage.jpg" data-caption="1967 Hunting Stand Patent · Vintage Art">
+      <img src="img_vintage.jpg" alt="1967 Hunting Stand Patent vintage art mixed media print Dan Sproul"/>
+      <div class="gal-overlay"><span class="gal-name">Hunting Stand Patent · 1967</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- PROMO -->
+<div class="promo">
+  <div class="promo-bg"></div>
+  <div class="promo-inner reveal">
+    <h2>Available as<br/><em>Fine Art Prints</em></h2>
+    <p>Every image available in museum-quality formats — canvas, metal, acrylic, framed &amp; more.<br/>Sold to homes, hotels &amp; businesses in all 50 states and 21 countries worldwide.</p>
+    <div class="btns">
+      <a href="https://dansproul.com/shop" target="_blank" class="btn btn-solid">Shop All Prints</a>
+      <a href="#contact" class="btn btn-out">Request Licensing</a>
+    </div>
+  </div>
+</div>
+
+<!-- PRINT TYPES -->
+<section id="prints" style="padding-top:0">
+  <div class="prints-grid">
+    <div class="print-card reveal">
+      <div class="p-icon"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx=".5"/><line x1="3" y1="9" x2="21" y2="9"/><line x1="3" y1="15" x2="21" y2="15"/></svg></div>
+      <h3>Canvas Prints</h3>
+      <p>Gallery-wrapped on premium cotton canvas. Ready to hang with no framing required.</p>
+    </div>
+    <div class="print-card reveal d1">
+      <div class="p-icon"><svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx=".5"/><rect x="5" y="7" width="14" height="10" rx=".5"/></svg></div>
+      <h3>Framed Prints</h3>
+      <p>Archival paper in handcrafted frames. Museum-quality, wall-ready immediately.</p>
+    </div>
+    <div class="print-card reveal d2">
+      <div class="p-icon"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx=".5"/><line x1="7" y1="5" x2="5" y2="19"/><line x1="17" y1="5" x2="19" y2="19"/></svg></div>
+      <h3>Metal Prints</h3>
+      <p>Vibrant dye-infused aluminum. Striking clarity with a sleek modern finish.</p>
+    </div>
+    <div class="print-card reveal d3">
+      <div class="p-icon"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="12" cy="12" r="4"/></svg></div>
+      <h3>Acrylic Prints</h3>
+      <p>Face-mounted under crystal-clear acrylic for brilliant depth and vivid color.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <p class="section-label reveal">About Dan</p>
+  <div class="about-grid">
+    <div class="about-img-wrap reveal">
+      <div class="about-img-box">Your Portrait Here</div>
+    </div>
+    <div class="about-text reveal d1">
+      <h2>A deep connection to<br/><em>nature &amp; the outdoors.</em></h2>
+      <p>Dan Sproul is an award-winning fine art photographer and artist based in Lima, Ohio. With over a decade behind the lens, his work captures breathtaking beauty from America's most iconic wild places — the glacial lakes of Alaska, the dramatic Oregon coastline, the blazing autumn aspens of Colorado, and the wildlife-rich coves of the Great Smoky Mountains.</p>
+      <p>His diverse portfolio spans vivid landscape photography, dramatic wildlife portraits, serene waterfall studies, and unique mixed media creations — including vintage patent drawings, historic maps, and textured composites. Each piece is crafted to bring the wonder of the natural world into your home or office.</p>
+      <p>Dan's prints have sold to thousands of collectors, businesses, and hotel chains across all 50 states and 21 countries. His work is available on canvas, metal, acrylic, framed prints, and more.</p>
+      <div class="stats">
+        <div><span class="stat-n">10+</span><span class="stat-l">Years</span></div>
+        <div><span class="stat-n">8K+</span><span class="stat-l">Prints Sold</span></div>
+        <div><span class="stat-n">21</span><span class="stat-l">Countries</span></div>
+        <div><span class="stat-n">10K+</span><span class="stat-l">Images</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BLOG STRIP -->
+<div class="blog-strip reveal">
+  <div class="blog-text">
+    <h3>Stories from the <em>Field</em></h3>
+    <p>Photography guides, location stories &amp; behind-the-lens insights<br/>from Dan's travels across America's wild places.</p>
+  </div>
+  <div class="blog-tags">
+    <a href="https://dansproul.com/blog" target="_blank" class="blog-tag">Fall in Colorado</a>
+    <a href="https://dansproul.com/blog" target="_blank" class="blog-tag">Alaska Road Trips</a>
+    <a href="https://dansproul.com/blog" target="_blank" class="blog-tag">Oregon Coast</a>
+    <a href="https://dansproul.com/blog" target="_blank" class="btn btn-out" style="font-size:.58rem;padding:10px 22px;">Visit the Blog →</a>
+  </div>
+</div>
+
+<!-- CONTACT -->
+<div class="contact-wrap" id="contact">
+  <p class="section-label reveal" style="justify-content:center">Get In Touch</p>
+  <h2 class="reveal">Let's bring <em>nature</em><br/>into your space.</h2>
+  <p class="reveal">Available for print sales, licensing &amp; interior design commissions</p>
+  <a href="mailto:mndphoto@hotmail.com" class="contact-email reveal">mndphoto@hotmail.com</a>
+  <div class="contact-cards reveal">
+    <div class="contact-card">
+      <p class="cc-label">Location</p>
+      <p class="cc-val">Lima, Ohio<br/>United States</p>
+    </div>
+    <div class="contact-card">
+      <p class="cc-label">Email</p>
+      <p class="cc-val">
+        <a href="mailto:mndphoto@hotmail.com">mndphoto@hotmail.com</a><br/>
+        Inquiries welcome anytime
+      </p>
+    </div>
+    <div class="contact-card">
+      <p class="cc-label">Licensing &amp; Wholesale</p>
+      <p class="cc-val">
+        <a href="https://dansproul.com/shop" target="_blank">dansproul.com/shop</a><br/>
+        Hotels &amp; interior designers welcome
+      </p>
+    </div>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <span>© 2026 Dan Sproul Fine Art Photography. All rights reserved.</span>
+  <span>Lima, Ohio · Fine Art Landscape &amp; Wildlife Photography</span>
+  <span><a href="https://dansproul.com" target="_blank">dansproul.com</a></span>
+</footer>
+
+<script>
+  // Cursor
+  const cursor = document.getElementById('cursor');
+  document.addEventListener('mousemove', e => {
+    cursor.style.left = e.clientX + 'px';
+    cursor.style.top  = e.clientY + 'px';
+  });
+  document.querySelectorAll('a, button, .coll-card, .print-card, .gal-item, .mockup-card').forEach(el => {
+    el.addEventListener('mouseenter', () => cursor.classList.add('hover'));
+    el.addEventListener('mouseleave', () => cursor.classList.remove('hover'));
+  });
+
+  // Lightbox
+  const lb     = document.getElementById('lightbox');
+  const lbImg  = document.getElementById('lbImg');
+  const lbCap  = document.getElementById('lbCaption');
+  const lbClose= document.getElementById('lbClose');
+
+  document.querySelectorAll('[data-lb]').forEach(el => {
+    el.addEventListener('click', () => {
+      lbImg.src = el.dataset.lb;
+      lbCap.innerHTML = el.dataset.caption || '';
+      lb.classList.add('open');
+    });
+  });
+  lbClose.addEventListener('click', () => lb.classList.remove('open'));
+  lb.addEventListener('click', e => { if (e.target === lb) lb.classList.remove('open'); });
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') lb.classList.remove('open'); });
+
+  // Scroll reveal
+  const obs = new IntersectionObserver(entries => {
+    entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+  }, { threshold: 0.07 });
+  document.querySelectorAll('.reveal').forEach(el => obs.observe(el));
+
+  // Smooth scroll
+  document.querySelectorAll('a[href^="#"]').forEach(a => {
+    a.addEventListener('click', e => {
+      const t = document.querySelector(a.getAttribute('href'));
+      if (t) { e.preventDefault(); t.scrollIntoView({ behavior: 'smooth' }); }
+    });
+  });
+</script>
+</body>
+</html>
